@@ -287,6 +287,7 @@ void MyDelegate::setModelData(QWidget* editor, QAbstractItemModel* model, const 
 
 bool MyDelegate::eventFilter(QObject* obj, QEvent* event)
 {
+	// 下拉框单元格被点击时，设置tableview的当前单元格选中
 	if (event->type() == QEvent::MouseButtonPress)
 	{
 		auto combox = qobject_cast<QComboBox*>(obj);
