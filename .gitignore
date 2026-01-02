@@ -17,3 +17,74 @@ CMakeUserPresets.json
 #  and can be added to the global gitignore or merged into this file.  For a more nuclear
 #  option (not recommended) you can uncomment the following to ignore the entire idea folder.
 #cmake-build-*
+n
+
+# === 构建目录（推荐 out-of-source build）===
+build/
+build-*/
+out/
+outbuild/
+Debug/
+Release/
+x64/
+x86/
+
+# === Visual Studio 生成的文件 ===
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.suo
+*.sdf
+*.opensdf
+*.pdb
+*.ilk
+*.idb
+*.tlog/
+*.obj
+*.exe
+*.dll
+*.lib
+*.exp
+*.iobj
+*.ipdb
+*.log
+*.res
+
+# Visual Studio 缓存和临时目录
+.vs/
+ipch/
+*.aps
+*.ncb
+*.user
+*.userosscache
+
+# === Qt Creator 生成的文件 ===
+CMakeLists.txt.user*
+*.config
+*.creator*
+*.files
+*.includes
+*.qbs.user
+*.autosave
+compile_commands.json
+
+# === Qt 自动生成的文件（moc、uic、rcc）===
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+*_plugin_import.cpp
+
+# === 其他常见临时/生成文件 ===
+*.qm
+*.qmlc
+*.jsc
+*.log
+*.tmp
+*~
+
+# === Windows 系统文件 ===
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
